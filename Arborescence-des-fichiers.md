@@ -9,9 +9,8 @@ Vous pouvez trouver ci-dessous l'arborescence des fichiers les plus importants d
   - requirements.txt (installation des modules et librairies nécessaires au bon fonctionnement du programme)
   - setup.py 
   - data 
-    - fichiers input (les données nécessaires en entrées : les données fournies par Google)
+      - fichiers input (les données nécessaires en entrées : les données fournies par Google)
   -  src 
-    - model
-      - définitions des classes
-    - debug_canvas.py (fonction d'affichage graphique)
-    - resolv.py (fichier de solution principal)
+      - model (définitions des classes)
+      - debug_canvas.py (fonction d'affichage graphique)
+      - resolv.py (fichier de solution principal)
